@@ -1,4 +1,3 @@
-[Install Suricata dan Konfigurasi Pada Debian Server]
 -> Install Suricata
 Pertama, perbarui repositori dengan perintah berikut:
 
